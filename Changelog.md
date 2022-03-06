@@ -1,3 +1,26 @@
+<a name="330"></a>
+## Build [[330]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/330)
+### __[Effects]__
+- complete effects editor ( -- physics, light and decals )
+- fix distortion effects
+- radiant can now draw effect xmodels
+- handle sound elements
+- better play, pause, retrigger logic
+- add edit-effect toolbar button
+- add "effects" menu-entry
+- register effect dvars
+- debug plume support (text in space)
+- fix nullptr assert in fx_origin frame when entering/leaving prefabs
+- fix random rotation around forward axis for fx_runner elements
+
+### __[General]__
+- re-implement sunpreview shadows (default off - __menu > renderer > light preview > enable sun shadows__)
+- ability to only draw shadows within a certain radius, increasing frames per second (similar to cubic clipping)
+- discord rich presence displaying current loaded map or prefab (can be disabled within preferences)
+- automatically load custom project file at startup
+
+---
+
 <a name="325"></a>
 ## Build [[325]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/325)
 ### __[Effects]__
