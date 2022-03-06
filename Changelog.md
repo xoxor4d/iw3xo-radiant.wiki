@@ -1,3 +1,10 @@
+<a name="331"></a>
+## Build [[331]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/331)
+### __[Effects]__
+Hotfix - the function effects::fx_origin_frame was accessing edit_entity each frame. This is unsave because it can point to junk memory when transitioning into and out of prefabs.
+
+---
+
 <a name="330"></a>
 ## Build [[330]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/330)
 ### __[Effects]__
