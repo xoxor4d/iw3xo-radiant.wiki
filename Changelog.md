@@ -1,3 +1,45 @@
+<a name="340"></a>
+## Build [[340]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/340)
+### __[Gui]__
+- update __Dear ImGui__ to v1.88+ (now comes with an event queue which should help with low fps situations)
+- improvements to text-input (window can be out of focus while typing) 
+
+### __[Gui - Camera Context Menu]__
+- ported camera context menu to imgui
+- holding the CTRL key whilst selecting brushes/patches by their material, will keep the context menu open (to select multiple)
+- prefabs / models (any entity) will display either its name or the classname of the entity instead of $opaque
+- add __texture fit / lmap__ if a single patch is selected
+- add __increase / decrease subdivision__ if a single curve patch is selected
+- add __enter / leave prefab__ 
+  + right click a prefab with or without selecting it will present an option to enter it
+  + context menu will always work and display "leave prefab", no matter what and where you click, if inside a prefab
+
+### __[Gui - Grid Context Menu]__
+- ported grid context menu to imgui (can be toggled within preferences > gui)
+- removed worldspawn from context menu
+- only show options valid for the current selection
+- context menu will always work and display "leave prefab" if inside a prefab
+
+### __[Gui - Vertex Edit Dialog]__
+- ported vertex edit dialog to imgui
+  + made hotkey open the imgui variant by default
+  + add old/new toggle to __preferences > gui__
+- add feature: add noise to selected vertices
+  + select vertices you want to apply noise to
+  + set noise scales to whatever you like (scale = units) and hit the "add noise" button
+
+### __[Misc]__
+- modelpreview: add button to refresh xmodel list
+- single character hotkeys are working properly now
+- revert changed hotkey for overbrightshift up/down (curve patch subdivision) to the original hotkey
+- add missing effects editor toolbar image
+- general clean-up and refactoring
+- changed imgui window-switching hotkey from CTRL+TAB to SHIFT+TAB so it does not interfere with the grid window
+- fix camera selection rectangle getting stuck when dragged out of the camera window
+- camera guizmo now translates selected vertices when in vertex select mode (patches)
+
+---
+
 <a name="331"></a>
 ## Build [[331]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/331)
 ### __[Effects]__
