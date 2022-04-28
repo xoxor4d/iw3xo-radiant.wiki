@@ -1,3 +1,34 @@
+<a name="350"></a>
+## Build [[350]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/350)
+### __[General]__
+- iw3xradiant now checks for newer releases upon starting and will display a message within the menubar (instead of _About_) with links to the latest changelog, the github release and a direct download link 
+- fixed a bug that let the mouse stay invisible when using Alt + Tab whilst moving the camera
+- removed default binding for the _ToggleZ_ and _ToggleCamera_ hotkeys
+- dragging models from the model previewer into the scene now automatically calls the model planting function
+- entity property editor: added a dropdown menu button next to the _add new key-value-pair_ button with kvp templates
+- radiant can now load xmodels with more then [__32704__] indices (now uses the same limit as iw3 [__1048576__])
+- added dvar __parse_debug__ to print entity and brush info while parsing a map file (off by default) to aid with parsing errors (can be toggled within _preferences > developer_)
+- added a filter for _fx_origins_ called FX to _other_ filters
+- added command __center_camera_on_selection__ with default hotkey "END" (hotkey to center the camera was changed to "CTRL + END")
+
+### __[Gui]__
+- refactored alot of the underlying gui code
+- all file dialogs are now done using a heavily modified version of Limeoats file dialog for Dear ImGui (https://github.com/Limeoats/L2DFileDialog)
+- added an option to use the original file dialogs (preferences > gui)
+- the empty entity that would normally stay when canceling the file dialogs to spawn misc_models / misc_prefabs will now be deleted automatically
+- selecting models in the file dialog to spawn misc_models now previews them in the model previewer (if it is open)
+- text-log within the console can now be highlighted and copied (per line only)
+- removed option to render either the grid or the camera window as mainframe backgrounds
+- removed the floating toolbar option
+
+### __[Gui - Grid Context Menu]__
+- sub-group entities within the create _entity list_ (similar to how og. radiant did it)
+- fixed a bug that let both the old and the new context menu appear at the same time
+- added ungroup entity option
+- slight visual tweaks
+
+---
+
 <a name="340"></a>
 ## Build [[340]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/340)
 ### __[Gui]__
