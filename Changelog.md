@@ -1,3 +1,28 @@
+<a name="352"></a>
+## Build [[352]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/352)
+### __[Gui]__
+- toolbar button "_open_" now uses the new filedialog aswell
+- the open-filedialog now has a file-filter/searchbar 
+- save/load the zero drop height option (toolbar option, probably an oversight by OG radiant devs)
+- add menubar menu _tools_
+- add rope and noise generator to _tools_ ^
+
+### __[Rope Generator]__
+- tool to generate a curve patch (rope/cable) between 2 info_null entities with options for slack, subdivision and thickness
+
+### __[Model Previewer]__
+- set default rendering technique to "fake sun"
+- added model-planting buttons
+- added LOD/ vertcount / surface information for the selected model
+
+### __[Renderer]__
+- added logic to visualize the sun direction (can be enabled and tweaked from the __menubar > renderer > Light/Sun Preview > Debug Sundirection__)
+
+### __[Renderer]__
+- disabled selection box when using the guizmo to translate vertices to fix deselection of vertices after translation 
+
+---
+
 <a name="350"></a>
 ## Build [[350]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/350)
 ### __[General]__
