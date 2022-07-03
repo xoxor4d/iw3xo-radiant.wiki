@@ -1,3 +1,37 @@
+<a name="369"></a>
+## Build [[369]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/369)
+
+### __[Breaking Changes]__
+- renamed and moved all config files from 'bin' to 'bin/IW3xRadiant'
+  - to keep your settings rename and move the following files:  
+  -> `iw3r_czwnd_imgui.ini` to `imgui.ini`  
+  -> `iw3r_dvars.cfg` to `dvars.cfg`  
+  -> `iw3r_hotkeys.ini` to `hotkeys.ini`  
+  -> `iw3r_toolbar.ini` to `toolbar.ini`  
+
+### __[New Features]__
+- __toolbox__ featuring all related functions for brushes / patches (surface inspector / entity properties can be integrated (default))
+  - option to integrate the camera toolbar into the toolbox sidebar
+- __prefab browser__ with thumbnail generation and drag to scene support (similar to model browser)
+- __layer dialog__ with proper hide and freeze controls
+- toast notifications
+- custom __texture favourite lists__ that can be created from within radiant (add/remove selected texture to/from the list)
+  - re-worked texture toolbar (no longer overlapping the texture window)
+
+### __[General / Gui]__
+- missing materials are now using a proper invalid_texture material and are no longer invisible
+- disabled 'guizmo brush mode' functionality + toggle button
+- bsp compile settings are now saved
+- added material name and texture dimensions to surface inspector
+- general under the hood gui improvements 
+
+### __[Bug Fixes]__
+- fixed an issue with brush extruding (ALT+Right Click) that could result in broken brushes
+- fixed a hotkey collision between brush extruding and brush texture offsetting (holding down alt and right mouse button)
+- filer dialog: fixed scrolling issues
+
+---
+
 <a name="360"></a>
 ## Build [[360]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/360)
 
