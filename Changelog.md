@@ -1,3 +1,23 @@
+<a name="372"></a>
+## Build [[372]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/372)
+
+### __[New Features]__
+- **Nvidia PhysX** integration with support for physics-enabled effect-models (can be turned into misc_models at any point) and dynamic prefabs
+
+### __[Bug Fixes]__
+- fixed debug rendering (model names / portal debugging etc) causing an assert when generating reflections
+- fixed a freeze that could occur on startup if a new release is available that has no downloadable content 
+- surface inspector: fixed sample size and general ranges
+- toggling bsp view no longer resets gameview
+- fixed prefab browser drag-drop logic
+- property editor with worldspawn settings no longer cripples fps
+- fixed a crash when creating curve patches using the toolbox
+- using a filter within the filedialog no longer crashes radiant when re-opening the filedialog
+- fixed a crash when turning off bsp view while an omni light effect is active
+- alot of small gui fixes and refactoring
+
+---
+
 <a name="369"></a>
 ## Build [[369]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/369)
 
