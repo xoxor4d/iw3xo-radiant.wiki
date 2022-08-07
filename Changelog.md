@@ -4,6 +4,13 @@
 ### __[New Features]__
 - **Nvidia PhysX** integration with support for physics-enabled effect-models (can be turned into misc_models at any point) and dynamic prefabs
 
+### __[General]__
+- added tutorials for using PhysX
+- pressing TAB while hovering the toolbox window now toggles between childs
+- drag-drop support from model browser to fx-editor visuals
+- invalid / non-material materials should no longer crash radiant upon loading
+(`mtlRaw->info.sortKey .. MTL_SORT_PRIMARY_SORT_KEY_BITS .. not in [x, x]` assert)
+
 ### __[Bug Fixes]__
 - fixed debug rendering (model names / portal debugging etc) causing an assert when generating reflections
 - fixed a freeze that could occur on startup if a new release is available that has no downloadable content 
