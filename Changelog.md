@@ -1,3 +1,42 @@
+<a name="411"></a>
+## Build [[411]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/411)
+
+### __[New Features]__
+- entity info window - hovering over an entity in the list will highlight it using a bounding box
+- integrated the layer window into the toolbox and made the context menu work on the hide and freeze buttons
+- selection-tint will now be applied to selected light entities
+- surface inspector: added a _'Use Original Logic'_ checkbox to toggle between new additive/subtractive - per surface - logic and the original surface inspector logic that uses settings of the first face and applies these onto all other selected surfaces/brushes.
+
+##### added new createFX functionality
+> - new kvp `fxloop`, `loop_wait` and `is_sound`  
+> - kvp `fxloop` `1` lets createFX generation use loopfx instead of createOneshotEffect eg: `maps\mp\_fx::loopfx("effect_1", (304.00, -140.00, 104.00), 50);`  
+with `loop_wait` specifying the timeout, 50 in this case.
+> - enable loopsound generation via kvp `is_sound` `1` & define sound with kvp `soundalias` `name`
+
+<br>
+
+### __[Fixes]__
+- fixed the 'flickering' outlines issue on selected objects that was occurring under certain conditions
+- fixed update check (rapidjson related)
+- limited amount of toast messages for very frequent error's
+- classnames drawn on the grid used a color that was changing when using the windows color dialog (K) -> switched to a different saved color
+- unbound default hotkey for the patch inspector (Shift + S)  
+`OG radiant does not clear the PatchInspector hWnd pointer upon closing the window. The hWnd pointer is boolean checked in multiple functions (like BeginDrag or OnSelect) to run PatchInspector related code. This leads to error messages upon selections until radiant is restarted.`
+
+##### surface inspector: 
+> - texture scalar used for width/size no longer affects texture shifting
+> - display correct shifting values (as orig. surface inspector) and inc/dec of 1 will no longer shift by a full texture width/height (made it seem like shifting was not working)
+
+<br>
+
+### __[Known Issues]__
+- active effects / physx objects might look like they “sink” into nearby geometry (based on camera distance)
+- effects in the effects browser will be culled based on radiant's camera position (only when BSP-view is active)
+
+---
+
+<br>
+
 <a name="400"></a>
 ## Build [[400]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/400)
 
@@ -36,15 +75,7 @@
 
 ---
 
-### __[Known Issues]__
-- active effects / physx objects might look like they “sink” into near-by geometry (based on camera distance)
-- effects in the effects browser will be culled based on radiants camera position (only when bsp-view is active)
-
-‌
-
-
-
----
+<br>
 
 <a name="377"></a>
 ## Build [[377]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/377)
@@ -72,6 +103,8 @@
 
 ---
 
+<br>
+
 <a name="372"></a>
 ## Build [[372]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/372)
 
@@ -98,6 +131,8 @@
 - alot of small gui fixes and refactoring
 
 ---
+
+<br>
 
 <a name="369"></a>
 ## Build [[369]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/369)
@@ -132,6 +167,8 @@
 - filer dialog: fixed scrolling issues
 
 ---
+
+<br>
 
 <a name="360"></a>
 ## Build [[360]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/360)
@@ -191,6 +228,8 @@
 
 ---
 
+<br>
+
 <a name="352"></a>
 ## Build [[352]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/352)
 ### __[Gui]__
@@ -215,6 +254,8 @@
 - disabled selection box when using the guizmo to translate vertices to fix deselection of vertices after translation 
 
 ---
+
+<br>
 
 <a name="350"></a>
 ## Build [[350]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/350)
@@ -246,6 +287,8 @@
 - slight visual tweaks
 
 ---
+
+<br>
 
 <a name="340"></a>
 ## Build [[340]](https://github.com/xoxor4d/iw3xo-radiant/releases/tag/340)
